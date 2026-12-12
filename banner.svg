@@ -1,0 +1,77 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Abyss Cyan & Shadow Violet Glow -->
+    <radialGradient id="abyssGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(210 110) rotate(22) scale(520 260)">
+      <stop offset="0%" stop-color="#38CFFF" stop-opacity="0.16"/>
+      <stop offset="48%" stop-color="#7C4DFF" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#05060C" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Sovereign Crimson Eclipse Glow -->
+    <radialGradient id="crimsonGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1040 280) rotate(-18) scale(460 220)">
+      <stop offset="0%" stop-color="#B81D20" stop-opacity="0.26"/>
+      <stop offset="55%" stop-color="#9E191B" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#05060C" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Architectural Grid Pattern (60px crisp subdivision of 120px) -->
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#F3EFF0" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+
+    <!-- Subtle Accent Gradient Bar -->
+    <linearGradient id="accentLine" x1="64" y1="0" x2="260" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#B81D20"/>
+      <stop offset="65%" stop-color="#7C4DFF"/>
+      <stop offset="100%" stop-color="#38CFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Base Void Canvas (#05060C) -->
+  <rect width="1200" height="320" fill="#05060C"/>
+  <rect width="1200" height="320" fill="url(#grid)"/>
+  <rect width="1200" height="320" fill="url(#abyssGlow)"/>
+  <rect width="1200" height="320" fill="url(#crimsonGlow)"/>
+
+  <!-- Hairline Outer Frame (0-radius, sharp) -->
+  <rect x="0.5" y="0.5" width="1199" height="319" stroke="#F3EFF0" stroke-opacity="0.14" stroke-width="1"/>
+
+  <!-- Corner Registration Marks (Neo-Editorial Sharp Brackets) -->
+  <!-- Top-Left Cyan -->
+  <path d="M 16 32 L 16 16 L 32 16" stroke="#38CFFF" stroke-width="2" fill="none"/>
+  <!-- Top-Right Bone -->
+  <path d="M 1168 16 L 1184 16 L 1184 32" stroke="#F3EFF0" stroke-opacity="0.35" stroke-width="1.5" fill="none"/>
+  <!-- Bottom-Left Bone -->
+  <path d="M 16 288 L 16 304 L 32 304" stroke="#F3EFF0" stroke-opacity="0.35" stroke-width="1.5" fill="none"/>
+  <!-- Bottom-Right Crimson -->
+  <path d="M 1168 304 L 1184 304 L 1184 288" stroke="#B81D20" stroke-width="2" fill="none"/>
+
+  <!-- Top Eyebrow Left -->
+  <text x="64" y="64" fill="#9E9BA8" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="12" font-weight="600" letter-spacing="4">KALIS LINTANG  ·  YOGYAKARTA</text>
+
+  <!-- Top-Right Sharp Status Box (rounded-none) -->
+  <rect x="942" y="42" width="194" height="30" fill="#100E0F" stroke="#F3EFF0" stroke-opacity="0.22" stroke-width="1"/>
+  <rect x="956" y="53" width="8" height="8" fill="#38CFFF"/>
+  <text x="975" y="61" fill="#F3EFF0" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="11" font-weight="700" letter-spacing="2.6">OPEN FOR 2026</text>
+
+  <!-- Main Hero Title: YEWUUE. -->
+  <text x="60" y="168" fill="#F3EFF0" font-family="Georgia, 'Times New Roman', serif" font-size="84" font-weight="700" letter-spacing="6">YEWUUE<tspan fill="#38CFFF">.</tspan></text>
+
+  <!-- Accent Rule -->
+  <rect x="64" y="192" width="180" height="2" fill="url(#accentLine)"/>
+
+  <!-- Main Bio Tagline -->
+  <text x="64" y="226" fill="#C8C5D4" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="18" font-weight="400" letter-spacing="0.6">Software Engineer. Sharp systems, silent execution.</text>
+
+  <!-- Vertical Scene Pip Indicator (Right Edge, mirroring yewu.biz.id/yewu) -->
+  <rect x="1156" y="114" width="3" height="36" fill="#38CFFF"/>
+  <rect x="1156" y="158" width="3" height="18" fill="#F3EFF0" fill-opacity="0.22"/>
+  <rect x="1156" y="184" width="3" height="18" fill="#B81D20" fill-opacity="0.85"/>
+
+  <!-- Bottom Divider Hairline -->
+  <line x1="64" y1="264" x2="1136" y2="264" stroke="#F3EFF0" stroke-opacity="0.12" stroke-width="1"/>
+
+  <!-- Bottom Metadata Bar -->
+  <text x="64" y="290" fill="#9E9BA8" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" letter-spacing="2.4">KALIS LINTANG PRADIPTA  //  SMKN 1 BANTUL · RPL</text>
+  <text x="1136" y="290" text-anchor="end" fill="#9E9BA8" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" letter-spacing="2.4">FULL-TIME &amp; FREELANCE  ·  <tspan fill="#F3EFF0">YEWU.BIZ.ID/YEWU</tspan></text>
+</svg>
