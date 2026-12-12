@@ -1,0 +1,28 @@
+<svg width="1200" height="16" viewBox="0 0 1200 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes pulseTravel {
+      0% { transform: translateX(-260px); opacity: 0; }
+      10% { opacity: 1; }
+      90% { opacity: 1; }
+      100% { transform: translateX(1240px); opacity: 0; }
+    }
+    .energy-pulse { animation: pulseTravel 4.2s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+  </style>
+  <defs>
+    <linearGradient id="pulseGrad" x1="0" y1="0" x2="240" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#B81D20" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#B81D20" stop-opacity="0.95"/>
+      <stop offset="70%" stop-color="#7C4DFF" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#38CFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="lineClip">
+      <rect x="0" y="6" width="1200" height="4"/>
+    </clipPath>
+  </defs>
+  <line x1="0" y1="8" x2="1200" y2="8" stroke="#F3EFF0" stroke-opacity="0.14" stroke-width="1"/>
+  <rect x="0" y="6" width="4" height="4" fill="#38CFFF"/>
+  <rect x="1196" y="6" width="4" height="4" fill="#B81D20"/>
+  <g clip-path="url(#lineClip)">
+    <rect class="energy-pulse" x="0" y="7" width="240" height="2" fill="url(#pulseGrad)"/>
+  </g>
+</svg>

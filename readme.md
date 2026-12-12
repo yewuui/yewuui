@@ -5,11 +5,21 @@
 </p>
 
 <p align="left">
+  <a href="https://yewu.biz.id/yewu">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2600&pause=900&color=38CFFF&background=05060C&center=false&vCenter=true&width=720&height=34&lines=SHARP+SYSTEMS%2C+SILENT+EXECUTION.;BACKEND+ARCHITECTURE+%2F+PHP%2C+LARAVEL+%26+BLADE;MOBILE+UTILITIES+%2F+FLUTTER+%26+DART;GAME+SYSTEMS+%2F+C%23+2D+LAN+RPG+%26+GODOT;OPEN+FOR+2026+%2F%2F+FULL-TIME+%26+FREELANCE" alt="Animated Status" />
+  </a>
+</p>
+
+<p align="left">
   <a href="https://yewu.biz.id/yewu"><img src="https://img.shields.io/badge/PORTFOLIO-YEWU.BIZ.ID-B81D20?style=for-the-badge" alt="Portfolio" /></a>
   <a href="https://yewu.biz.id/cv/Kalis-Lintang-CV.pdf"><img src="https://img.shields.io/badge/RESUME-CV_PDF-05060C?style=for-the-badge&logo=readthedocs&logoColor=38CFFF" alt="CV PDF" /></a>
   <a href="https://www.linkedin.com/in/kalis-lintang-798519450"><img src="https://img.shields.io/badge/LINKEDIN-KALIS_LINTANG-05060C?style=for-the-badge&logo=linkedin&logoColor=F3EFF0" alt="LinkedIn" /></a>
   <a href="https://instagram.com/kalis_lp"><img src="https://img.shields.io/badge/INSTAGRAM-%40KALIS__LP-05060C?style=for-the-badge&logo=instagram&logoColor=7C4DFF" alt="Instagram" /></a>
   <a href="mailto:kalislintang88@gmail.com"><img src="https://img.shields.io/badge/EMAIL-LET'S_BUILD-9E191B?style=for-the-badge&logo=gmail&logoColor=F3EFF0" alt="Email" /></a>
+</p>
+
+<p align="left">
+  <img src="./divider.svg" width="100%" alt="" />
 </p>
 
 ### `01` // SELECTED WORK
@@ -20,6 +30,10 @@
 | `2026` | **EDUROUTE** | Full-Stack · Career Guide | `Laravel` `Tailwind` `MySQL` | Visual learning tracks and career maps built to guide students. |
 | `2026` | **GATETAP** | Flutter · Mobile Utility | `Flutter` `Dart` | Lightweight daily mobile tool built in Flutter and Dart. |
 | `2025` | **NUSANTARA FARM** | C# · 2D LAN RPG | `C#` `Pixel 2D` `LAN` | Indonesian offline LAN multiplayer pixel game for Android & Windows. |
+
+<p align="left">
+  <img src="./divider.svg" width="100%" alt="" />
+</p>
 
 ### `02` // CORE STACK
 
@@ -38,6 +52,10 @@
   <img src="https://img.shields.io/badge/Git-05060C?style=for-the-badge&logo=git&logoColor=B81D20" alt="Git" />
 </p>
 
+<p align="left">
+  <img src="./divider.svg" width="100%" alt="" />
+</p>
+
 ### `03` // TELEMETRY
 
 <p align="left">
@@ -50,5 +68,7 @@
 </p>
 
 <p align="left">
-  <sub><code>LET'S BUILD.</code> &nbsp;·&nbsp; KALIS LINTANG PRADIPTA &nbsp;·&nbsp; SMKN 1 BANTUL &nbsp;·&nbsp; YOGYAKARTA, ID</sub>
+  <a href="mailto:kalislintang88@gmail.com">
+    <img src="./footer.svg" width="100%" alt="LET'S BUILD. — Kalis Lintang Pradipta" />
+  </a>
 </p>
