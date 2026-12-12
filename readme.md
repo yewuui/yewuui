@@ -1,4 +1,4 @@
-[[./banner.svg]](https://yewu.biz.id/yewu)
+[[/banner.svg]](https://yewu.biz.id/yewu)
 
 [[https://img.shields.io/badge/PORTFOLIO-YEWU.BIZ.ID-B81D20?style=for-the-badge]](https://yewu.biz.id/yewu) [[https://img.shields.io/badge/RESUME-CV_PDF-05060C?style=for-the-badge&logo=readthedocs&logoColor=38CFFF]](https://yewu.biz.id/cv/Kalis-Lintang-CV.pdf) [[https://img.shields.io/badge/LINKEDIN-KALIS_LINTANG-05060C?style=for-the-badge&logo=linkedin&logoColor=F3EFF0]](https://www.linkedin.com/in/kalis-lintang-798519450) [[https://img.shields.io/badge/INSTAGRAM-%40KALIS__LP-05060C?style=for-the-badge&logo=instagram&logoColor=7C4DFF]](https://instagram.com/kalis_lp) [[https://img.shields.io/badge/EMAIL-LET'S_BUILD-9E191B?style=for-the-badge&logo=gmail&logoColor=F3EFF0]](mailto:kalislintang88@gmail.com)
 
